@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Konstituciya — Davlatning Asosiy Qonuni</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #e0f2fe, #ecfdf5);
+      color: #1f2937;
+      margin: 0;
+      padding: 32px 16px;
+    }
+
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      background: #ffffff;
+      border-radius: 14px;
+      padding: 30px;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.08);
+      border-top: 6px solid #0284c7;
+    }
+
+    h1 {
+      color: #0369a1;
+      margin-top: 0;
+    }
+
+    h2 {
+      color: #0f766e;
+    }
+
+    .box {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-left: 4px solid #0284c7;
+      border-radius: 8px;
+      padding: 14px;
+      margin-bottom: 14px;
+    }
+
+    .box strong {
+      color: #0f766e;
+    }
+
+    .box p {
+      margin: 6px 0;
+    }
+
+    ul {
+      padding-left: 20px;
+      line-height: 1.6;
+    }
+
+    .footer {
+      margin-top: 24px;
+      padding-top: 14px;
+      border-top: 1px solid #e2e8f0;
+      font-size: 14px;
+      color: #475569;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Konstituciya — Davlatning Asosiy Qonuni</h1>
+
+    <div class="box">
+      <p><strong>8-dekabr — O‘zbekiston Respublikasi Konstitutsiyasi kuni</strong></p>
+      <p><strong>9-aprel — Qoraqalpog‘iston Respublikasi Konstituciyasi kuni</strong></p>
+    </div>
+
+    <h2>Asosiy tamoyillar</h2>
+    <ul>
+      <li>Xalq hokimiyatchiligi</li>
+      <li>Inson huquq va erkinliklarining ustuvorligi</li>
+      <li>Qonun ustuvorligi</li>
+      <li>Ta'lim olish huquqi</li>
+    </ul>
+
+    <h2>Muhim moddalar</h2>
+
+    <div class="box">
+      <strong>1-modda:</strong>
+      <p>O‘zbekiston — boshqaruvning respublika shakliga ega bo‘lgan suveren, demokratik, huquqiy, ijtimoiy va dunyoviy davlat.</p>
+    </div>
+
+    <div class="box">
+      <strong>13-modda:</strong>
+      <p>O‘zbekiston Respublikasida demokratiya umuminsoniy prinsiplarga asoslanadi, ularga ko‘ra inson, uning hayoti, erkinligi, sha'ni, qadr-qimmati va boshqa ajralmas huquqlari oliy qadriyat hisoblanadi.</p>
+    </div>
+
+    <div class="box">
+      <strong>50-modda:</strong>
+      <p>Har kim ta'lim olish huquqiga ega. Davlat uzluksiz ta'lim tizimi, uning har xil turlari va shakllari rivojlanishini ta'minlaydi.</p>
+    </div>
+
+    <div class="footer">
+      Muallif: <strong>SarbinazM</strong>
+    </div>
+  </div>
+</body>
+</html>
